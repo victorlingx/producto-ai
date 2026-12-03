@@ -1,0 +1,23 @@
+# Secretos
+.env
+
+# Entorno y cachés de Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Datos generados (se recrean con los scripts)
+data/app.db
+data/chroma/
+data/normativa/excluidos/
+
+# Material local que no se publica
+Teoria/
+tests/
+pytest.ini
+.claude/
+
+# Documentación interna: solo se publica el README
+*.md
+!README.md

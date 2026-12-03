@@ -1,0 +1,149 @@
+================================================================================
+RESUMEN: LEY DE PROTECCIÓN DE DATOS PERSONALES (LEY N° 29733)
+Y SU REGLAMENTO (DECRETO SUPREMO N° 003-2013-JUS)
+================================================================================
+
+1. OBJETO Y ÁMBITO DE APLICACIÓN
+--------------------------------------------------------------------------------
+- Objeto: Garantizar el derecho fundamental a la protección de datos personales
+  (Art. 2, numeral 6 de la Constitución Política del Perú) mediante su adecuado
+  tratamiento en entidades públicas y privadas.
+- Alcance: Aplica a todos los datos personales contenidos (o destinados a serlo)
+  en bancos de datos públicos o privados cuyo tratamiento se realice en el
+  territorio nacional, sin importar el soporte (físico o digital).
+- Excepciones (No aplica a):
+  * Bancos de datos creados por personas naturales para fines exclusivamente
+    privados, domésticos o familiares.
+  * Bancos de datos públicos cuando sean estrictamente necesarios para la
+    defensa nacional, seguridad pública o investigación y represión del delito.
+
+
+2. DEFINICIONES CLAVE
+--------------------------------------------------------------------------------
+- Datos personales: Toda información sobre una persona natural que la identifica
+  o la hace identificable.
+- Datos sensibles: Tienen protección especial. Incluyen datos biométricos,
+  origen racial y étnico, ingresos económicos, opiniones políticas, religiosas,
+  filosóficas o morales, afiliación sindical, salud (física/mental) y vida sexual.
+- Banco de datos personales: Conjunto organizado de datos personales
+  (automatizado o no).
+- Titular de datos personales: Persona natural a quien pertenecen los datos.
+- Titular del banco de datos: Persona natural, jurídica o entidad pública que
+  decide la finalidad, contenido, tratamiento y seguridad del banco de datos.
+- Encargado de tratamiento: Quien realiza el tratamiento de datos por encargo
+  del titular del banco de datos.
+- Flujo transfronterizo: Transferencia internacional de datos a un destinatario
+  en otro país.
+- Anonimización vs. Disociación: Ambos impiden identificar al titular. La
+  anonimización es IRREVERSIBLE; la disociación es REVERSIBLE.
+
+
+3. PRINCIPIOS RECTORES (8 PRINCIPIOS)
+--------------------------------------------------------------------------------
+1. Legalidad: Se prohíbe recopilar datos por medios fraudulentos, desleales o
+   ilícitos.
+2. Consentimiento: Todo tratamiento requiere el permiso del titular (salvo
+   excepciones de ley).
+3. Finalidad: Los datos deben recopilarse para un fin determinado, explícito y
+   lícito, y no usarse para otros fines.
+4. Proporcionalidad: El tratamiento debe ser adecuado, relevante y no excesivo.
+5. Calidad: Los datos deben ser veraces, exactos, actualizados y conservarse
+   solo el tiempo necesario.
+6. Seguridad: Deben adoptarse medidas técnicas, organizativas y legales para
+   evitar alteración, pérdida o acceso no autorizado.
+7. Disposición de recurso: El titular debe tener vías administrativas o
+   judiciales para reclamar si se vulneran sus derechos.
+8. Nivel de protección adecuado: Para transferencias internacionales, el país
+   receptor debe garantizar un nivel de protección equiparable al peruano.
+
+
+4. CONSENTIMIENTO Y EXCEPCIONES
+--------------------------------------------------------------------------------
+- Características del consentimiento: Debe ser LIBRE, PREVIO, EXPRESO,
+  INEQUÍVOCO e INFORMADO. (En entornos digitales vale "hacer clic" o similar).
+- Datos sensibles: El consentimiento debe otorgarse obligatoriamente POR ESCRITO
+  (firma manuscrita, digital u otro mecanismo de autenticación).
+- Revocación: El titular puede revocar su consentimiento en cualquier momento,
+  sin justificación previa y de forma gratuita. El responsable tiene un plazo
+  máximo de 5 días hábiles para adecuar el tratamiento.
+- Menores de edad: Requiere consentimiento de padres o tutores. Excepción:
+  mayores de 14 y menores de 18 años pueden consentir si la información está en
+  lenguaje comprensible (salvo bienes/servicios restringidos para adultos).
+- Principales excepciones al consentimiento (Art. 14):
+  * Funciones de entidades públicas en sus competencias.
+  * Fuentes accesibles al público (guías, diarios, SUNARP, etc.).
+  * Datos de solvencia patrimonial y crédito.
+  * Ejecución de una relación contractual en la que el titular es parte.
+  * Datos de salud en circunstancias de riesgo médico o salud pública.
+  * Cuando se aplique anonimización o disociación.
+  * Prevención de lavado de activos y financiamiento del terrorismo.
+
+
+5. DERECHOS DEL TITULAR (DERECHOS ARCO Y OTROS)
+--------------------------------------------------------------------------------
+El ejercicio de estos derechos ante entidades privadas es GRATUITO.
+Plazos máximos de respuesta (en días hábiles):
+
+- Derecho de Información (8 días): Conocer finalidad, destinatarios, existencia
+  del banco de datos, identidad del titular, transferencias y tiempo de
+  conservación antes de dar los datos.
+- Derecho de Acceso (20 días): Obtener toda la información que sobre sí mismo
+  sea objeto de tratamiento, cómo se recopiló y a quién se transfirió.
+- Derecho de Rectificación / Actualización / Inclusión (10 días): Corregir
+  datos inexactos, falsos, incompletos o desactualizados.
+- Derecho de Cancelación / Supresión (10 días): Eliminar datos que ya no son
+  necesarios, venció su plazo o se revocó el consentimiento (previo bloqueo).
+- Derecho de Oposición (10 días): Impedir o cesar el tratamiento por motivos
+  fundados y legítimos (o si provienen de fuentes públicas sin consentimiento).
+- Otros derechos:
+  * Impedir el suministro a terceros.
+  * Tratamiento objetivo (no ser sometido a decisiones basadas únicamente en
+    evaluaciones automatizadas de personalidad/conducta).
+  * Tutela: Si se deniega un derecho, se puede reclamar ante la Autoridad
+    Nacional (procedimiento trilateral) o vía judicial (Hábeas Data).
+  * Indemnización: Derecho a ser indemnizado por daños derivados del
+    incumplimiento de la ley.
+
+
+6. OBLIGACIONES, SEGURIDAD Y REGISTRO NACIONAL
+--------------------------------------------------------------------------------
+- Confidencialidad: El titular, encargado y personal deben guardar secreto sobre
+  los datos, incluso después de terminada la relación laboral o contractual.
+- Seguridad digital: Control de accesos (usuarios/contraseñas, privilegios),
+  registros de trazabilidad (logs), respaldos (backups) y cifrado/firmas para
+  transferencias electrónicas.
+- Seguridad física (papel): Armarios con llave, acceso restringido a personal
+  autorizado, destrucción segura de copias y protección en traslados.
+- Registro Nacional de Protección de Datos Personales (RNPDP): Es OBLIGATORIO
+  inscribir la creación, modificación o cancelación de bancos de datos públicos
+  y privados, así como las comunicaciones de flujo transfronterizo.
+
+
+7. AUTORIDAD NACIONAL, INFRACCIONES Y SANCIONES
+--------------------------------------------------------------------------------
+- Autoridad Nacional de Protección de Datos Personales (ANPD): Es ejercida por
+  el Ministerio de Justicia y Derechos Humanos (Dirección General de Protección
+  de Datos Personales). Administra el RNPDP, fiscaliza, resuelve reclamos y
+  sanciona.
+
+- Escala de Multas (en Unidades Impositivas Tributarias - UIT):
+  1. Infracciones LEVES: De 0.5 UIT hasta 5 UIT.
+     (Ej: No inscribir bancos de datos en el RNPDP, recopilar datos excesivos,
+     incumplir medidas de seguridad en datos no sensibles).
+  2. Infracciones GRAVES: De más de 5 UIT hasta 50 UIT.
+     (Ej: Tratar datos sin consentimiento, obstaculizar derechos ARCO,
+     incumplir confidencialidad, usar datos para fines distintos, obstruir la
+     fiscalización, incumplir seguridad en datos sensibles).
+  3. Infracciones MUY GRAVES: De más de 50 UIT hasta 100 UIT.
+     (Ej: Recopilar datos por medios fraudulentos/ilícitos, dar información
+     falsa a la Autoridad, incumplir medidas correctivas, atentar contra otros
+     derechos fundamentales).
+
+- Reglas adicionales sobre sanciones:
+  * Tope máximo: La multa no puede exceder el 10% de los ingresos brutos anuales
+    del infractor del ejercicio anterior.
+  * Multas coercitivas: Hasta 10 UIT por incumplir obligaciones accesorias.
+  * Incentivo de pronto pago: Se considera pagada la multa si se abona el 60%
+    antes del vencimiento del plazo.
+  * Reincidencia: La tercera infracción leve en un mismo año se sanciona como
+    grave; la tercera grave se sanciona como muy grave.

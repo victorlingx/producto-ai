@@ -1,0 +1,155 @@
+================================================================================
+RESUMEN: LEY DE GESTIÓN INTEGRAL DE RESIDUOS SÓLIDOS
+(DECRETO LEGISLATIVO N° 1278)
+================================================================================
+
+1. OBJETO, FINALIDAD Y ÁMBITO DE APLICACIÓN
+--------------------------------------------------------------------------------
+- Objeto: Establecer derechos, obligaciones, atribuciones y responsabilidades
+  de la sociedad para maximizar la eficiencia en el uso de materiales y asegurar
+  una gestión y manejo de residuos sólidos económica, sanitaria y ambientalmente
+  adecuada.
+- Jerarquía / Finalidad (en orden de prioridad):
+  1. Prevención o minimización de la generación de residuos en origen.
+  2. Recuperación y valorización (material y energética): reutilización,
+     reciclaje, compostaje, coprocesamiento, etc.
+  3. Disposición final: Es la ÚLTIMA alternativa y debe realizarse en
+     infraestructura autorizada y ambientalmente adecuada.
+- Exclusiones (No aplica a):
+  * Residuos radiactivos (competencia del IPEN).
+  * Residuos propios de actividades militares (Ministerio de Defensa).
+  * Aguas residuales y residuos líquidos incorporados a su manejo (ANA / MVCS).
+  * Emisiones de gases y material particulado descargadas al ambiente.
+
+
+2. PRINCIPIOS RECTORES (ART. 5)
+--------------------------------------------------------------------------------
+1. Economía circular: Considera todo el ciclo de vida de los bienes, buscando
+   la regeneración y recuperación de recursos.
+2. Valorización de residuos: Los residuos son un potencial recurso económico;
+   se prioriza su aprovechamiento antes que su disposición final.
+3. Responsabilidad Extendida del Productor (REP): Fabricantes, importadores,
+   distribuidores y comercializadores deben aplicar criterios de ecoeficiencia
+   y participar en el ciclo de vida del producto (incluyendo postconsumo).
+4. Responsabilidad compartida: Corresponsabilidad social entre generadores,
+   operadores de residuos y municipalidades.
+5. Protección del ambiente y la salud pública: Garantizar la salud individual y
+   colectiva y el derecho a un ambiente equilibrado.
+
+
+3. EFICIENCIA DE MATERIALES Y MATERIAL DE DESCARTE
+--------------------------------------------------------------------------------
+- Material de descarte: Insumos provenientes de actividades productivas que son
+  directamente aprovechables por la misma u otra actividad económica. Puede
+  transferirse sin que le apliquen las normas de residuos sólidos (se rige por
+  normas de transporte de mercancías). Si pierde utilidad o va a disposición
+  final, se considera residuo sólido.
+- Bienes priorizados (REP): El MINAM aprueba qué bienes de consumo masivo (por
+  su gran volumen o peligrosidad) están sujetos a un régimen especial de
+  recuperación y valorización.
+
+
+4. COMPETENCIAS INSTITUCIONALES PRINCIPALES
+--------------------------------------------------------------------------------
+- MINAM (Ente rector): Aprueba el PLANRES, norma el manejo de residuos,
+  autoriza importación/tránsito/exportación de residuos, administra el SIGERSOL
+  y el Registro Autoritativo de Empresas Operadoras (EO-RS), y declara en
+  emergencia la gestión de residuos.
+- OEFA: Supervisa, fiscaliza y sanciona a los titulares de infraestructura de
+  residuos (municipales o EO-RS) y áreas degradadas. Elabora el Inventario
+  Nacional de Áreas Degradadas.
+- SENACE: Evalúa y aprueba los EIA de proyectos de infraestructura de residuos
+  municipales (si sirven a 2 o más regiones) y no municipales/mixtos fuera de
+  instalaciones productivas.
+- Autoridades Sectoriales: Regulan, fiscalizan y sancionan residuos no
+  municipales de su sector (minería, industria, construcción, etc.).
+- MINSA (DIGESA): Norma y controla riesgos sanitarios de residuos de
+  establecimientos de salud y servicios médicos de apoyo.
+- MTC: Norma y autoriza el transporte de residuos peligrosos en vías nacionales
+  y regionales (en más de una región).
+- Gobiernos Regionales: Aprueban infraestructura que sirva a 2 o más provincias
+  y fiscalizan establecimientos de salud (vía DIRESA).
+- Municipalidades Provinciales: Aprueban el PIGARS, emiten compatibilidad de
+  uso de suelo, aprueban infraestructura de ámbito provincial y clausuran
+  botaderos.
+- Municipalidades Distritales: Garantizan el servicio de limpieza pública,
+  recolección, transporte y disposición final; promueven segregación en fuente
+  y formalizan a los recicladores.
+
+
+5. CLASIFICACIÓN Y OPERACIONES DE MANEJO DE RESIDUOS
+--------------------------------------------------------------------------------
+- Clasificación:
+  * Según manejo: Peligrosos (autocombustibles, explosivos, corrosivos,
+    reactivos, tóxicos, radiactivos o patógenos; incluye envases de sustancias
+    peligrosas) y No Peligrosos.
+  * Según autoridad: Municipales (domiciliarios, barrido, comerciales
+    asimilables y municipales especiales) y No Municipales (actividades
+    extractivas, productivas y de servicios).
+
+- Las 9 Operaciones de Manejo (Art. 32):
+  1. Barrido y limpieza de espacios públicos.
+  2. Segregación: Obligatoria en la fuente (prohibida en áreas de disposición
+     final). Debe seguir el código de colores (NTP 900.058).
+  3. Almacenamiento: En espacios exclusivos y segregados.
+  4. Recolección: Debe ser selectiva (integrando a recicladores formalizados).
+  5. Valorización: Material (reciclaje, compostaje, reutilización) o Energética
+     (coprocesamiento, coincineración, biochar).
+  6. Transporte: Por municipalidades o EO-RS autorizadas.
+  7. Transferencia: Paso de vehículos menores a mayores (almacenamiento temporal
+     máximo de 12 horas).
+  8. Tratamiento: Modificar características para reducir peligrosidad o
+     facilitar valorización/disposición.
+  9. Disposición final: Aislamiento/confinamiento en rellenos sanitarios, de
+     seguridad o mixtos. Está prohibido disponer residuos en botaderos.
+
+
+6. OBLIGACIONES DE LOS GENERADORES Y RESPONSABILIDAD
+--------------------------------------------------------------------------------
+- Generadores Municipales: Segregar en la fuente, almacenar adecuadamente y
+  entregar al servicio municipal o recicladores formalizados. Pagar arbitrios.
+- Generadores No Municipales:
+  * Segregar, caracterizar y almacenar adecuadamente sus residuos.
+  * Priorizar la valorización y asegurar el tratamiento/disposición final.
+  * Llevar un registro interno y reportar en el SIGERSOL la Declaración Anual
+    de Manejo de Residuos Sólidos.
+  * Presentar los Manifiestos de Manejo de Residuos Peligrosos.
+  * Verificar que las EO-RS contratadas cuenten con autorizaciones vigentes y
+    póliza de seguro (si manejan residuos peligrosos).
+- Responsabilidad por daños: La contratación de terceros NO exime al generador
+  de responsabilidad. Si por negligencia o dolo contribuye al daño, responde
+  administrativa, civil y penalmente hasta por 20 AÑOS desde la disposición
+  final.
+
+
+7. EMPRESAS OPERADORAS (EO-RS), RECICLADORES E INFRAESTRUCTURA
+--------------------------------------------------------------------------------
+- Empresas Operadoras de Residuos Sólidos (EO-RS):
+  * Deben estar inscritas en el registro del MINAM y contar con un ingeniero
+    sanitario u otro profesional especializado en la dirección técnica.
+  * Si manejan residuos peligrosos, deben contar obligatoriamente con una
+    póliza de seguro contra daños a terceros, materiales y ambientales.
+  * Las MYPE solo pueden operar con residuos no peligrosos.
+- Recicladores: Los recicladores y asociaciones debidamente formalizados se
+  integran a los sistemas municipales de recolección selectiva de residuos no
+  peligrosos.
+- Infraestructuras: Centros de acopio municipales, plantas de valorización,
+  plantas de transferencia e infraestructuras de disposición final (rellenos).
+- Áreas Degradadas (Botaderos): Deben ser clausuradas y recuperadas (Plan de
+  Recuperación) o adecuadas para operar legalmente (Programa de Reconversión).
+
+
+8. INFORMACIÓN, FINANCIAMIENTO Y RÉGIMEN SANCIONADOR
+--------------------------------------------------------------------------------
+- SIGERSOL: Sistema oficial administrado por el MINAM para reportar y difundir
+  información sobre la gestión de residuos (municipal y no municipal).
+- Financiamiento: Las municipalidades pueden firmar convenios con empresas de
+  servicios públicos para cobrar los arbitrios de limpieza. Se promueve el uso
+  de Asociaciones Público-Privadas (APP), Obras por Impuestos (OxI) y el
+  FONAM para construir infraestructura.
+- Supervisión y Sanciones: Ejercidas por OEFA, Autoridades Sectoriales,
+  Gobiernos Regionales y Municipalidades según su competencia. Se aplican las
+  sanciones de la Ley General del Ambiente (Ley N° 28611) y medidas
+  administrativas (preventivas, cautelares, correctivas y multas coercitivas).
+- Derogación: Deroga la antigua Ley N° 27314 (Ley General de Residuos Sólidos)
+  una vez que entra en vigencia el reglamento del D.L. N° 1278.
