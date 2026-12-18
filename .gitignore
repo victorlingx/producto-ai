@@ -21,3 +21,4 @@ pytest.ini
 # Documentación interna: solo se publica el README
 *.md
 !README.md
+docs/
